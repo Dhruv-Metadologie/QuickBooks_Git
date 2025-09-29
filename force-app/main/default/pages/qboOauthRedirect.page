@@ -1,0 +1,88 @@
+
+<!-- <apex:page lightningStylesheets="true" controller="qboOAuthHandlerClass" action="{!getOAuthTokens}" >
+    <apex:form>
+        <apex:pageMessage rendered="{!isAuthorizationSuccess}" summary="Authorization is Succesfull" severity="confirm" strength="3"/>
+        <apex:outputPanel rendered="{!showOAuthButton}">
+            <apex:commandButton value="Authorize QuickBooks Online" onclick="window.open('{!buttonUrl}', '_blank ');window.close();"/>
+        </apex:outputPanel>
+    </apex:form>
+</apex:page>
+
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.apps4rent.com%2Fblog%2Fquickbooks-salesforce%2F&psig=AOvVaw0XNXrY3eNmHwaREjN2syK-&ust=1759156390779000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCPiiv7fW-48DFQAAAAAdAAAAABAE
+
+-->
+
+
+<!-- <apex:page lightningStylesheets="true" controller="qboOAuthHandlerClass" action="{!getOAuthTokens}">
+    <apex:form>
+        <div class="slds-grid slds-grid_vertical-align-center slds-grid_align-center slds-p-around_medium" style="min-height: 300px;">
+            <div class="slds-box slds-theme_default slds-text-align_center" style="width: 400px;">
+
+                 Logo or Image 
+                <img src="https://www.apps4rent.com/blog/wp-content/uploads/2020/02/QuickBooks-Salesforce-Integration.png"
+                alt="QuickBooks Logo" style="max-width: 200px; margin-bottom: 20px;" />
+
+                 Success Message
+                <apex:pageMessage 
+                    rendered="{!isAuthorizationSuccess}" 
+                    summary="Authorization is Successful" 
+                    severity="confirm" 
+                    strength="3"
+                />
+
+                Auth Button
+                <apex:outputPanel rendered="{!showOAuthButton}">
+                    <apex:commandButton 
+                        value="Authorize QuickBooks Online" 
+                        onclick="window.open('{!buttonUrl}', '_blank'); window.close();" 
+                        styleClass="slds-button slds-button_brand slds-m-top_medium" 
+                    />
+                </apex:outputPanel>
+
+            </div>
+        </div>
+    </apex:form>
+</apex:page> -->
+
+<apex:page lightningStylesheets="true" controller="qboOAuthHandlerClass" action="{!getOAuthTokens}">
+    <apex:form>
+        <!-- Full-screen center wrapper -->
+        <div class="slds-grid slds-grid_vertical slds-grid_align-center slds-grid_vertical-align-center slds-p-around_x-large" 
+     style="min-height: 100vh; background-color: #f4f6f9; padding-left: 45%;">
+
+            <!-- Centered box -->
+            <div class="slds-box slds-theme_default slds-p-around_large slds-text-align_center slds-shadow_large" style="max-width: 450px; width: 100%; border-radius: 8px;">
+
+                <!-- Optional Heading -->
+                <h1 class="slds-text-heading_medium slds-m-bottom_medium">Connect to QuickBooks</h1>
+
+
+                <!-- Image -->
+                <img src="https://www.apps4rent.com/blog/wp-content/uploads/2020/02/QuickBooks-Salesforce-Integration.png" 
+                alt="QuickBooks Logo" style="max-width: 150px; margin-bottom: 30px;" />
+
+                <!-- Success Message -->
+                <div class="slds-m-bottom_medium">
+                    <apex:pageMessage 
+                    rendered="{!isAuthorizationSuccess}" 
+                    summary="Authorization is Successful" 
+                    severity="confirm" 
+                    strength="3"
+                    />
+                </div>
+
+                <!-- OAuth Button -->
+                <apex:outputPanel rendered="{!showOAuthButton}">
+                    <apex:commandButton 
+                        value="Authorize QuickBooks Online" 
+                        onclick="window.open('{!buttonUrl}', '_blank'); window.close();" 
+                        styleClass="slds-button slds-button_brand slds-m-top_medium" 
+                    />
+                </apex:outputPanel>
+
+            </div>
+        </div>
+    </apex:form>
+</apex:page>
+
+
